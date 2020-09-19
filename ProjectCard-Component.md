@@ -4,6 +4,7 @@ The ProjectCard component displays all the highlight information for any project
 The ProjectCard component was intended to be used inside the ProjectsContainer component. The ProjectsContainer components will iterate over all the user's projects and create a card for each of them. Simply embed the ProjectCard component in the project mapping function on the ProjectsContainer component with all the props that it requires. 
 
 ### Example Usage
+**ProjectsContainer.component.tsx**
 ```javascript
 {projects.map((project) => (
     <Grid item xs={12} md={6} key={project._id}>
