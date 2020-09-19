@@ -2,7 +2,7 @@
 Welcome to the CollaboGreat Wiki! Here you'll find all the documentation created for this product. 
 
 ### What is CollaboGreat?
-is a highly configurable team collaboration software used to increase the productivity of remote and localized teams.
+CollaboGreat is a highly configurable team collaboration software used to increase the productivity of both remote and localized teams.
 
 ### What Can I Find In This Documentation?
 * Use Cases for the product
