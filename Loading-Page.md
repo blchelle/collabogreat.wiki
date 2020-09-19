@@ -12,3 +12,7 @@ The Loading page is used entirely as a loading animation for page loads. Thus, t
 </Suspense>
 ```
 
+## Mockups
+The Loading Page component will same on all screen sizes with the only difference being the size of the [CGLoadingSpinner](https://github.com/blchelle/collabogreat/wiki/CGLoadingSpinner-Component)<br/><br/>
+![Loading](https://user-images.githubusercontent.com/39068407/93687643-768c0d00-fa7c-11ea-9665-88078c0006d7.png)
+
