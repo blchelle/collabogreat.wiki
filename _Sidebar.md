@@ -7,3 +7,4 @@
     * [Dropdown](https://github.com/blchelle/collabogreat/wiki/Dropdown-Component)
         * [CreateDropdown](https://github.com/blchelle/collabogreat/wiki/CreateDropdown-Component) 
     * [ProjectCard](https://github.com/blchelle/collabogreat/wiki/ProjectCard-Component) 
+    * [ProjectsContainer](https://github.com/blchelle/collabogreat/wiki/ProjectsContainer-Component) 
