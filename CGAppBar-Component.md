@@ -1,4 +1,3 @@
-# CGAppBar Component
 The CGAppBar component will be used by authenticated users to quickly perform common actions and navigate the app.
 
 ## Usage
