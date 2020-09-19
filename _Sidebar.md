@@ -11,3 +11,4 @@
     * [ProjectsContainer](https://github.com/blchelle/collabogreat/wiki/ProjectsContainer-Component)
 * React Pages
     * [Loading Page](https://github.com/blchelle/collabogreat/wiki/Loading-Page)
+    * [NotFound Page](https://github.com/blchelle/collabogreat/wiki/NotFound-Page)
