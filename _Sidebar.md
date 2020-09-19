@@ -8,4 +8,6 @@
         * [CreateDropdown](https://github.com/blchelle/collabogreat/wiki/CreateDropdown-Component)
         * [UserDropdown](https://github.com/blchelle/collabogreat/wiki/UserDropdown-Component)
     * [ProjectCard](https://github.com/blchelle/collabogreat/wiki/ProjectCard-Component) 
-    * [ProjectsContainer](https://github.com/blchelle/collabogreat/wiki/ProjectsContainer-Component) 
+    * [ProjectsContainer](https://github.com/blchelle/collabogreat/wiki/ProjectsContainer-Component)
+* React Pages
+    * [Loading Page](https://github.com/blchelle/collabogreat/wiki/Loading-Page)
