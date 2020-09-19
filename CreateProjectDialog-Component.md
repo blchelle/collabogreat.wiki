@@ -1,8 +1,7 @@
-# CreateProjectDialog Component
 The CreateProjectDialog component will be used when a user wants to create a new project. This component is a dialog that will come into the foreground.
 
 ## Usage
-The CreateProjectDialog component is only going to be available to to authenticaated users, there are going to be a couple of different ways which a user can access it. The most common way is going to be to click the "Create" button in the [CGAppBar](https://github.com/blchelle/collabogreat/wiki/CGAppBar-Component) component. Then the CreateDropdown will apprear. When the user clicks on the "Create Project" menu item in the dropdown, the CreateProjectDialog component will launch.
+The CreateProjectDialog component is only going to be available to authenticated users, there are going to be a couple of different ways in which a user can access it. The most common way is going to be to click the "Create" button in the [CGAppBar](https://github.com/blchelle/collabogreat/wiki/CGAppBar-Component) component. Then the CreateDropdown will appear. When the user clicks on the "Create Project" menu item in the dropdown, the CreateProjectDialog component will launch.
 
 ## Mockups
 The CreateProjectDialog component has 2 different layouts to make it more responsive on large and small screen sizes
