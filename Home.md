@@ -12,5 +12,5 @@ CollaboGreat is a highly configurable team collaboration software used to increa
 * Database diagrams explaining the database structure
 * Storyboards for the front-end UI design
 
-## Note
+## Note ⚠
 This product is still a work in progress. As a result of that, the documentation is also a work in progress
