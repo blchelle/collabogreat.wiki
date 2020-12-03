@@ -121,7 +121,8 @@ From the above entities and relationships, the following set of collections seem
     email: String,
     image: URL,
     bio: String,
-    projects: ProjectId[], // The strings are ids of projects
+    projectInvites: ProjectId[],
+    projects: ProjectId[],
     googleId?: String | Null,
     facebookId?: String | Null,
     githubId?: String | Null
@@ -167,4 +168,38 @@ From the above entities and relationships, the following set of collections seem
 ```
 
 ## Use Cases
-To be continued
+The below use cases will provide skeleton implementations for the queries and logic that need to be performed in order to achieve common actions within the app.
+
+#### UC 1: How does a user sign in / sign up?
+1. When the user signs in, they will do so through OAuth with either Google, Facebook, or GitHub.
+2. After they authenticate with their OAuth, they will get an id back from their provider.
+3. We use this id to query the database for users with that id for that provider 
+```typescript
+// 'provider' is a string containing 'google', 'facebook', or 'github'
+// 'profile.id' is the id from the provider
+if (await User.findOne({[`${provier}Id`]: profile.id}) {
+    // User already has an account
+}
+else {
+    // User needs to create an account
+}
+```
+4. If the id exists in the database, sign in the user
+5. If the id does not exist in the database
+    1. Confirm that the email associated with the user's OAuth Account is not taken in the DB. Send an error and return if it is
+    2. Create a new entry in the User collection for the new user.
+
+#### UC 2: Creating a Project
+1. When a user creates a project they will be required to give the following info.
+    * Title
+    * Description (optional)
+    * Members (The creator will be a member by default)
+**Transaction Start**
+2. Create a document in the Project collection with the information provided by the user.
+3. Update the user document so that the ProjectId is added to the projects field.
+4. Updates the documents of the remaining user members so that ProjectId is added to the project invites field.
+**Transaction End**
+
+#### UC 3: Accepting a Project Invitation
+1. To accept a project invitation, users must have that project id in their projectInvites field.
+2. Upon accepting the invite, the projectId will move from the projectInvites field to the project field.
