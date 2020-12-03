@@ -145,7 +145,8 @@ From the above entities and relationships, the following set of collections seem
     title: String,
     description: String,
     project: ProjectId,
-    user: UserId
+    user: UserId,
+    status: String
 }
 ```
 
@@ -203,3 +204,41 @@ else {
 #### UC 3: Accepting a Project Invitation
 1. To accept a project invitation, users must have that project id in their projectInvites field.
 2. Upon accepting the invite, the projectId will move from the projectInvites field to the project field.
+
+#### UC 4: Deleting a User
+1. When we delete a user we have to keep in mind all the things that may be referencing the user's id (Projects, Tasks)
+**Transaction Start**
+2. Remove the user's Id from each of the projects that reference the user
+3. Remove the user's Id from each of the tasks that reference the user
+4. Delete the user document
+**Transaction Complete**
+
+#### UC 5: Deleting a Project
+1. When we delete a project we have to keep in mind all the things that may be referencing the projects id (Users, Tasks)
+**Transaction Start**
+2. Remove the project's Id from each of the users that reference the projects
+3. Remove the project's Id from each of the tasks that reference the project
+4. Delete the project document
+**Transaction Complete**
+
+#### UC 6: Creating a Task
+1. When we create a task, the user must give the following information
+    * A title for the task
+    * A description for the task (optional but recommended)
+    * The project that the task will be for, users can only create tasks for projects that they are part of and permission within the project to do so
+    * The user that will be assigned to the task, only users from the project can be assigned to the task
+2. The task will initialize its status to the name of the first stage in the project's board.
+3. Insert a document into the tasks collection with the information from above
+
+#### UC 7: Deleting a Task
+1. When we delete a task, we know that nothing is going to be referencing the task
+2. Remove the document from the tasks collection
+
+#### UC 8: Modifying a Task
+1. Modifying a task could involve changing its title or it could be as simple as moving the task between stages.
+2. Simply change the modified fields in the task's document.
+
+#### UC 9: Check if a User has Permission
+1. Various actions within a project will require the user's to have some level of permission (Creating a Task, Deleting a Task, Removing Members, etc...)
+2. Check the project document to determine the user's role within the project
+3. Check the role document to check the permissions that that role has within the project
